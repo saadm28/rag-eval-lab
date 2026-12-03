@@ -68,6 +68,28 @@ def check_alignment(
 
 
 @app.command()
+def retrieve(
+    parser: str = typer.Option("vidore_md"),
+    chunker: str = typer.Option("recursive_400"),
+    retriever: str = typer.Option("bm25"),
+):
+    """Run one retrieval configuration and print its average metrics."""
+    from rag_eval_lab.experiment import run
+
+    res = run(parser, chunker, retriever)
+    latencies = sorted(res.query_seconds)
+    p50 = latencies[len(latencies) // 2] * 1000
+    p95 = latencies[int(len(latencies) * 0.95)] * 1000
+    metrics = "  ".join(f"{k} {v:.3f}" for k, v in res.summary().items())
+    typer.echo(f"{parser} | {chunker} | {retriever} | {res.n_chunks} chunks")
+    typer.echo(f"  {metrics}")
+    typer.echo(
+        f"  parse {res.parse_seconds_per_page * 1000:.0f} ms/page (cached after first run) | "
+        f"index {res.index_seconds:.1f} s | query p50 {p50:.2f} ms, p95 {p95:.2f} ms"
+    )
+
+
+@app.command()
 def stats():
     """Summarise the question set and its gold pages."""
     pages = load_pages()

@@ -7,18 +7,32 @@ license = "MIT"
 authors = [{ name = "Saad Muhammad" }]
 requires-python = ">=3.12,<3.13"
 dependencies = [
+    "bm25s>=0.3.17",
     "huggingface-hub>=0.26",
+    "numpy>=2.5.5",
     "pyarrow>=17",
     "pydantic>=2.9",
     "pypdf>=5.0",
+    "pystemmer>=3.1.0",
+    "tiktoken>=0.14.0",
     "typer>=0.12",
 ]
 
 [project.scripts]
 rel = "rag_eval_lab.cli:app"
 
+[project.optional-dependencies]
+parsers = [
+    "docling>=2.156.0",
+    "pymupdf4llm>=2.2",
+]
+models = [
+    "sentence-transformers>=6.3.0",
+]
+
 [dependency-groups]
 dev = [
+    "hypothesis>=6.170.27",
     "pytest>=8",
     "ruff>=0.7",
 ]
@@ -39,5 +53,8 @@ select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-markers = ["data: needs the downloaded dataset (run `make data` first)"]
-addopts = "-m 'not data'"
+markers = [
+    "data: needs the downloaded dataset (run `make data` first)",
+    "models: downloads open model weights from Hugging Face",
+]
+addopts = "-m 'not data and not models'"

@@ -1,7 +1,7 @@
 .PHONY: setup data check stats lint test
 
-setup:  ## install dependencies into .venv
-	uv sync
+setup:  ## install everything, including local parsers and models
+	uv sync --all-extras
 
 data:  ## download the pinned dataset subset (~30 MB) into data/raw
 	uv run rel download
