@@ -1,0 +1,92 @@
+"""Command-line entry point: `rel <command>`."""
+
+from collections import Counter, defaultdict
+from functools import cache
+from statistics import mean
+
+import typer
+from pypdf import PdfReader
+
+from rag_eval_lab import config
+from rag_eval_lab.data import load_docs, load_gold, load_pages, load_queries
+from rag_eval_lab.data.alignment import check_doc, sample_pages
+from rag_eval_lab.data.download import download_all
+
+app = typer.Typer(no_args_is_help=True, add_completion=False)
+
+
+@app.command()
+def download(force: bool = typer.Option(False, help="Re-download files that already exist.")):
+    """Download the pinned dataset subset into data/raw."""
+    paths = download_all(force=force)
+    size_mb = sum(p.stat().st_size for p in paths) / 1e6
+    typer.echo(f"{len(paths)} files in {config.RAW_DIR} ({size_mb:.1f} MB)")
+
+
+@app.command("check-alignment")
+def check_alignment(
+    pages_per_doc: int = typer.Option(60, help="Pages to compare per filing (gold pages first)."),
+    seed: int = 0,
+):
+    """Verify that relevance-label page numbers match the PDF pages."""
+    pages = load_pages()
+    queries = load_queries()
+    gold = load_gold({q.query_id for q in queries}, pages)
+    meta = load_docs()
+
+    by_doc: dict[str, dict[int, str]] = defaultdict(dict)
+    for p in pages.values():
+        by_doc[p.doc_id][p.page] = p.markdown
+    gold_by_doc: dict[str, set[int]] = defaultdict(set)
+    for g in gold.values():
+        for key in g:
+            gold_by_doc[key.doc_id].add(key.page)
+
+    all_ok = True
+    typer.echo(
+        f"{'doc':<24}{'pdf':>6}{'labels':>8}{'meta':>6}{'checked':>9}"
+        f"{'offset 0':>10}{'median sim':>12}  ok"
+    )
+    for doc_id in sorted(by_doc):
+        reader = PdfReader(config.RAW_DIR / "pdfs" / f"{doc_id}.pdf")
+        text_at = cache(lambda i, r=reader: r.pages[i].extract_text() or "")
+        gold_sample = set(sorted(gold_by_doc[doc_id])[: pages_per_doc // 2])
+        sample = sample_pages(list(by_doc[doc_id]), gold_sample, pages_per_doc, seed)
+        res = check_doc(doc_id, by_doc[doc_id], text_at, len(reader.pages), meta[doc_id], sample)
+        sims = sorted(res.similarities)
+        median = sims[len(sims) // 2] if sims else 0.0
+        zero = res.offsets[0] / res.checked if res.checked else 0.0
+        all_ok &= res.aligned
+        typer.echo(
+            f"{doc_id:<24}{res.pdf_pages:>6}{res.dataset_pages:>8}{res.metadata_pages:>6}"
+            f"{res.checked:>9}{zero:>10.0%}{median:>12.2f}  {'✓' if res.aligned else '✗'}"
+        )
+        if res.offsets[0] != res.checked:
+            typer.echo(f"{'':<24}non-zero offsets: {dict(res.offsets)}")
+    typer.echo("All filings aligned." if all_ok else "ALIGNMENT PROBLEM - see rows marked ✗.")
+    raise typer.Exit(0 if all_ok else 1)
+
+
+@app.command()
+def stats():
+    """Summarise the question set and its gold pages."""
+    pages = load_pages()
+    queries = load_queries()
+    gold = load_gold({q.query_id for q in queries}, pages)
+
+    typer.echo(f"Questions ({config.LANGUAGE}): {len(queries)}")
+    for label, counter in [
+        ("type", Counter(q.query_type_for_generation for q in queries)),
+        ("format", Counter(q.query_format for q in queries)),
+        ("generator", Counter(q.generator for q in queries)),
+    ]:
+        typer.echo(f"  by {label}: {dict(counter.most_common())}")
+
+    n_gold = [len(g) for g in gold.values()]
+    n_full = [sum(s == 2 for s in g.values()) for g in gold.values()]
+    n_docs = [len({k.doc_id for k in g}) for g in gold.values()]
+    typer.echo(f"Gold pages per question: mean {mean(n_gold):.1f}, max {max(n_gold)}")
+    typer.echo(f"Questions with no full-answer (score 2) page: {sum(n == 0 for n in n_full)}")
+    typer.echo(f"Questions with no gold pages at all: {sum(n == 0 for n in n_gold)}")
+    typer.echo(f"Questions spanning more than one filing: {sum(n > 1 for n in n_docs)}")
+    typer.echo(f"Pages: {len(pages)} across {len({p.doc_id for p in pages.values()})} filings")
