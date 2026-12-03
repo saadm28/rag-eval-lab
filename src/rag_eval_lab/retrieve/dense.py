@@ -1,6 +1,7 @@
 """Dense retrieval with local embedding models, plus an on-disk embedding cache."""
 
 import hashlib
+import time
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Protocol
@@ -34,7 +35,10 @@ EMBEDDERS = {
         "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
         query_prompt_name="query",
     ),
-    "bge-m3": EmbedderSpec("BAAI/bge-m3", "5617a9f61b028005a4858fdac845db406aefb181"),
+    # BGE-M3's main branch only ships pickle weights (pytorch_model.bin). We pin the
+    # commit of Hugging Face's official safetensors conversion (refs/pr/130, opened by
+    # SFconvertbot), so the weights load from safetensors at a known version.
+    "bge-m3": EmbedderSpec("BAAI/bge-m3", "9a0624b896d81da7492a910ffa53731274b6cf3d"),
     "bge-small": EmbedderSpec(
         "BAAI/bge-small-en-v1.5",
         "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
@@ -71,14 +75,16 @@ class SentenceTransformerEmbedder:
         return self._model
 
     def _encode(self, texts: list[str], **kwargs) -> np.ndarray:
-        return self.model.encode(
+        vecs = self.model.encode(
             texts,
             batch_size=self.batch_size,
-            normalize_embeddings=True,
             convert_to_numpy=True,
             show_progress_bar=len(texts) > 1000,
             **kwargs,
         ).astype(np.float32)
+        # Normalise in float32: some models run in half precision on Apple GPUs, and
+        # normalising there leaves norms ~1e-3 off, so dot products aren't exact cosines.
+        return vecs / np.linalg.norm(vecs, axis=1, keepdims=True).clip(min=1e-12)
 
     def embed_documents(self, texts: list[str]) -> np.ndarray:
         return self._encode(texts)
@@ -90,32 +96,40 @@ class SentenceTransformerEmbedder:
 
 
 class CachedEmbedder:
-    """Wraps an embedder; reuses vectors for an identical (model, kind, texts) batch."""
+    """Caches document embeddings on disk, keyed by model, version and the exact texts.
+
+    Queries are never cached, so measured query latency is always real. The time
+    spent computing document embeddings is stored next to the vectors, so a cached
+    run still reports the true indexing cost in `doc_embed_seconds`.
+    """
 
     def __init__(self, inner: Embedder, cache_dir: Path, version: str = ""):
         self.inner = inner
         self.name = inner.name
         self.cache_dir = cache_dir
         self.version = version
+        self.doc_embed_seconds = 0.0
 
-    def _cached(self, kind: str, texts: list[str], fn) -> np.ndarray:
-        h = hashlib.sha256(f"{self.name}\0{self.version}\0{kind}".encode())
+    def embed_documents(self, texts: list[str]) -> np.ndarray:
+        h = hashlib.sha256(f"{self.name}\0{self.version}\0docs".encode())
         for t in texts:
             h.update(t.encode())
             h.update(b"\0")
-        path = self.cache_dir / self.name / f"{kind}-{h.hexdigest()[:20]}.npy"
-        if path.exists():
+        path = self.cache_dir / self.name / f"docs-{h.hexdigest()[:20]}.npy"
+        timing = path.with_suffix(".seconds")
+        if path.exists() and timing.exists():
+            self.doc_embed_seconds = float(timing.read_text())
             return np.load(path)
-        vecs = fn(texts)
+        start = time.perf_counter()
+        vecs = self.inner.embed_documents(texts)
+        self.doc_embed_seconds = time.perf_counter() - start
         path.parent.mkdir(parents=True, exist_ok=True)
         np.save(path, vecs)
+        timing.write_text(f"{self.doc_embed_seconds:.3f}")
         return vecs
 
-    def embed_documents(self, texts: list[str]) -> np.ndarray:
-        return self._cached("docs", texts, self.inner.embed_documents)
-
     def embed_queries(self, texts: list[str]) -> np.ndarray:
-        return self._cached("queries", texts, self.inner.embed_queries)
+        return self.inner.embed_queries(texts)
 
 
 class DenseRetriever:

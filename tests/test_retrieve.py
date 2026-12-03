@@ -97,14 +97,24 @@ def test_dense_retriever_with_fake_embedder():
     assert ranking[0][0] == 2
 
 
-def test_cached_embedder_reuses_vectors(tmp_path):
+def test_cached_embedder_reuses_document_vectors_and_their_timing(tmp_path):
     inner = FakeEmbedder()
     cached = CachedEmbedder(inner, tmp_path)
     first = cached.embed_documents(TEXTS)
+    first_seconds = cached.doc_embed_seconds
     second = cached.embed_documents(TEXTS)
     assert inner.calls == 1
     np.testing.assert_array_equal(first, second)
+    assert cached.doc_embed_seconds == pytest.approx(first_seconds, abs=1e-3)
     cached.embed_documents(TEXTS[:2])  # different batch -> new entry
+    assert inner.calls == 2
+
+
+def test_cached_embedder_never_caches_queries(tmp_path):
+    inner = FakeEmbedder()
+    cached = CachedEmbedder(inner, tmp_path)
+    cached.embed_queries(["q"])
+    cached.embed_queries(["q"])
     assert inner.calls == 2
 
 

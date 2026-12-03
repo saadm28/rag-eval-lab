@@ -89,6 +89,40 @@ def retrieve(
     )
 
 
+@app.command("run-grid")
+def run_grid(
+    only: str = typer.Option("", help="Run only configs whose track or label contains this."),
+    force: bool = typer.Option(False, help="Re-run configs that already have results."),
+):
+    """Run every planned configuration and save per-question results."""
+    from rag_eval_lab.experiment import RESULTS_DIR, run, run_id
+    from rag_eval_lab.grid import GRID
+
+    for c in GRID:
+        if only and only.lower() not in f"{c.track} {c.label}".lower():
+            continue
+        path = RESULTS_DIR / f"{run_id(c.parser, c.chunker, c.retriever)}.json"
+        if path.exists() and not force:
+            typer.echo(f"skip  {c.label} (already run)")
+            continue
+        typer.echo(f"run   {c.track} | {c.label}", nl=False)
+        res = run(c.parser, c.chunker, c.retriever)
+        res.save()
+        typer.echo(f"  ->  recall@5 {res.summary()['recall@5']:.3f}")
+
+
+@app.command()
+def report():
+    """Rebuild results/RESULTS.md from saved runs (no models or data needed)."""
+    from rag_eval_lab.experiment import load_results
+    from rag_eval_lab.report import build_report
+
+    text = build_report(load_results())
+    out = config.REPO_ROOT / "results" / "RESULTS.md"
+    out.write_text("# Results\n\n" + text + "\n")
+    typer.echo(text)
+
+
 @app.command()
 def stats():
     """Summarise the question set and its gold pages."""
