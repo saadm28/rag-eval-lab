@@ -29,6 +29,9 @@ parsers = [
 models = [
     "sentence-transformers>=6.3.0",
 ]
+plot = [
+    "matplotlib>=3.9",
+]
 
 [dependency-groups]
 dev = [

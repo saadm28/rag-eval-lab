@@ -1,5 +1,6 @@
 """Command-line entry point: `rel <command>`."""
 
+import json
 from collections import Counter, defaultdict
 from functools import cache
 from statistics import mean
@@ -84,7 +85,7 @@ def retrieve(
     typer.echo(f"{parser} | {chunker} | {retriever} | {res.n_chunks} chunks")
     typer.echo(f"  {metrics}")
     typer.echo(
-        f"  parse {res.parse_seconds_per_page * 1000:.0f} ms/page (cached after first run) | "
+        f"  parse {res.parse_seconds / res.n_pages * 1000:.0f} ms/page (cached after first run) | "
         f"index {res.index_seconds:.1f} s | query p50 {p50:.2f} ms, p95 {p95:.2f} ms"
     )
 
@@ -111,16 +112,57 @@ def run_grid(
         typer.echo(f"  ->  recall@5 {res.summary()['recall@5']:.3f}")
 
 
+QUESTIONS_FILE = config.REPO_ROOT / "results" / "questions.json"
+
+
+@app.command("export-questions")
+def export_questions():
+    """Save each question's source and filings to results/questions.json (needs the data).
+
+    The report uses this for its robustness table, so it can be rebuilt without the data.
+    """
+    pages = load_pages()
+    queries = load_queries()
+    gold = load_gold({q.query_id for q in queries}, pages)
+    out = {
+        q.query_id: {
+            "source": "human" if q.generator == "human" else "synthetic",
+            "type": q.query_type_for_generation,
+            "filings": sorted({k.doc_id for k in gold[q.query_id]}),
+        }
+        for q in queries
+    }
+    QUESTIONS_FILE.write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
+    typer.echo(f"{len(out)} questions -> {QUESTIONS_FILE.relative_to(config.REPO_ROOT)}")
+
+
+def _questions() -> dict[int, dict] | None:
+    if not QUESTIONS_FILE.exists():
+        return None
+    return {int(k): v for k, v in json.loads(QUESTIONS_FILE.read_text()).items()}
+
+
 @app.command()
 def report():
     """Rebuild results/RESULTS.md from saved runs (no models or data needed)."""
     from rag_eval_lab.experiment import load_results
     from rag_eval_lab.report import build_report
 
-    text = build_report(load_results())
+    text = build_report(load_results(), _questions())
     out = config.REPO_ROOT / "results" / "RESULTS.md"
     out.write_text("# Results\n\n" + text + "\n")
     typer.echo(text)
+
+
+@app.command()
+def chart():
+    """Redraw the README charts from saved runs (needs the `plot` extra)."""
+    from rag_eval_lab.chart import draw_all
+    from rag_eval_lab.experiment import load_results
+    from rag_eval_lab.report import grid_rows
+
+    for path in draw_all(grid_rows(load_results()), config.REPO_ROOT / "results" / "charts"):
+        typer.echo(f"wrote {path.relative_to(config.REPO_ROOT)}")
 
 
 @app.command()

@@ -63,3 +63,23 @@ def test_report_includes_baseline_comparisons_and_failures():
 
 def test_report_without_baseline_says_so():
     assert "not been run" in build_report({})
+
+
+def test_report_breaks_differences_down_by_question_source_and_filing():
+    results = {r.id: r for r in [_result(BASELINE, 0.0), _result(PLANNED[0], 0.1)]}
+    questions = {
+        q: {"source": "human" if q % 2 else "synthetic", "filings": [f"bank{q % 3}"]}
+        for q in range(50)
+    }
+    text = build_report(results, questions)
+    assert "Does it hold up?" in text
+    assert "n=25" in text
+    assert "| 0 / 3 |" in text  # higher than baseline in all three filings
+
+
+def test_grid_rows_mark_only_holm_significant_differences():
+    from rag_eval_lab.report import grid_rows
+
+    rows = grid_rows({r.id: r for r in [_result(BASELINE, 0.0), _result(PLANNED[0], 0.3)]})
+    assert rows[0].vs_baseline is None and not rows[0].significant
+    assert rows[1].significant

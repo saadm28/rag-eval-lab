@@ -17,6 +17,22 @@ Primary metric: **recall@5** (share of gold pages in the top 5), 309 questions. 
 | D. Retrieval | Hybrid (BM25 + dense, RRF) | 0.446 [0.404, 0.489] | +0.009 [-0.018, +0.037] | 1.000 | 0.764 | 0.698 | 0.486 | 24.7 / 26.5 | 0.655 | 15.6 |
 | D. Retrieval | Hybrid + reranker | 0.475 [0.432, 0.517] | +0.038 [+0.003, +0.072] | 0.228 | 0.806 | 0.757 | 0.527 | 7180.5 / 7956.6 | 0.655 | 15.6 |
 
+**Does it hold up?** Δ recall@5 vs baseline by who wrote the question, and the number of filings (of 6) where the variant scores lower / higher than the baseline (275 questions whose answer pages sit in one filing):
+
+| Variant | Δ human-written (n=215) | Δ synthetic (n=94) | Filings lower / higher |
+|---|---|---|---|
+| Dataset OCR text (reference) | +0.008 | +0.034 | 2 / 4 |
+| PyMuPDF4LLM (rule-based) | -0.024 | -0.018 | 4 / 2 |
+| Recursive, 200 tokens | +0.008 | -0.038 | 3 / 3 |
+| Recursive, 800 tokens | -0.070 | -0.038 | 6 / 0 |
+| Structure-aware, 400 tokens | +0.017 | +0.019 | 1 / 5 |
+| Whole page | +0.012 | -0.006 | 2 / 4 |
+| BGE-M3 | -0.070 | -0.072 | 6 / 0 |
+| bge-small-en-v1.5 | -0.069 | -0.090 | 5 / 1 |
+| BM25 (keyword) | -0.042 | -0.090 | 5 / 1 |
+| Hybrid (BM25 + dense, RRF) | +0.018 | -0.010 | 3 / 3 |
+| Hybrid + reranker | +0.065 | -0.024 | 1 / 5 |
+
 **Why questions were missed** (no relevant page in the top 5):
 
 | Variant | Missed | parse | not_retrieved | ranked_low |

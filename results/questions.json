@@ -1,0 +1,2202 @@
+{
+ "0": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "synthetic",
+  "type": "boolean"
+ },
+ "1": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "2": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "3": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "4": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "5": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "synthetic",
+  "type": "enumerative"
+ },
+ "6": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "7": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "8": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "9": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "10": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "11": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "12": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024",
+   "goldman_sachs_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "13": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "synthetic",
+  "type": "numerical"
+ },
+ "14": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "15": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "enumerative"
+ },
+ "16": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "17": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "numerical"
+ },
+ "18": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "19": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "20": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "21": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "22": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "23": {
+  "filings": [
+   "bank_of_america_2024",
+   "goldman_sachs_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "24": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "numerical"
+ },
+ "25": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "26": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "27": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "28": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "29": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "30": {
+  "filings": [
+   "citigroup_2024",
+   "morgan_stanley_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "31": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "synthetic",
+  "type": "numerical"
+ },
+ "32": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "33": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "34": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "boolean"
+ },
+ "35": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "36": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "37": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "boolean"
+ },
+ "38": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024",
+   "goldman_sachs_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "39": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "40": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "41": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "42": {
+  "filings": [
+   "bank_of_america_2024",
+   "jpmorgan_chase_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "43": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "44": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "45": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "46": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "boolean"
+ },
+ "47": {
+  "filings": [
+   "jpmorgan_chase_2024",
+   "morgan_stanley_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "48": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "49": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "50": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "synthetic",
+  "type": "numerical"
+ },
+ "51": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "synthetic",
+  "type": "enumerative"
+ },
+ "52": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "53": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "54": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "boolean"
+ },
+ "55": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "56": {
+  "filings": [
+   "citigroup_2024",
+   "goldman_sachs_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "57": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "58": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "59": {
+  "filings": [
+   "bank_of_america_2024",
+   "jpmorgan_chase_2024"
+  ],
+  "source": "synthetic",
+  "type": "boolean"
+ },
+ "60": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "61": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "62": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "63": {
+  "filings": [
+   "goldman_sachs_2024",
+   "jpmorgan_chase_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "64": {
+  "filings": [
+   "bank_of_america_2024",
+   "wells_fargo_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "65": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "66": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "67": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "68": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "69": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "70": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "71": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "enumerative"
+ },
+ "72": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "73": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "74": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "synthetic",
+  "type": "numerical"
+ },
+ "75": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "synthetic",
+  "type": "boolean"
+ },
+ "76": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "77": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "boolean"
+ },
+ "78": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "79": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "80": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "boolean"
+ },
+ "81": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "82": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "synthetic",
+  "type": "extractive"
+ },
+ "83": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "84": {
+  "filings": [
+   "citigroup_2024",
+   "goldman_sachs_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "85": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "86": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "87": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "88": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "numerical"
+ },
+ "89": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "90": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "compare-contrast"
+ },
+ "91": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "92": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "synthetic",
+  "type": "open-ended"
+ },
+ "93": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "synthetic",
+  "type": "numerical"
+ },
+ "94": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "95": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "96": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "97": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "98": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "99": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "100": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "101": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "102": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "103": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "104": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "105": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "106": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "107": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "108": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "multi-hop"
+ },
+ "109": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "110": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "111": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "112": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "113": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "114": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "115": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "116": {
+  "filings": [
+   "citigroup_2024",
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "117": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "118": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "119": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "120": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "121": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "122": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "123": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "124": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "125": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "126": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "127": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "128": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "129": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "130": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "131": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "132": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "133": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "134": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "135": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "136": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "137": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "138": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "139": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024",
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "140": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "141": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "142": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "143": {
+  "filings": [
+   "bank_of_america_2024",
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "144": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "145": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "146": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "147": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "148": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "149": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "150": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "151": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "152": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "153": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "154": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "155": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "156": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "157": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "158": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "159": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "160": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "161": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "162": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "163": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "164": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "165": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "166": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "167": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "168": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "169": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "170": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "171": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "172": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "173": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "174": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "175": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "176": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "177": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "178": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "179": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "180": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "181": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "182": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "183": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "184": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "185": {
+  "filings": [
+   "goldman_sachs_2024",
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "186": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "187": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "188": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "189": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "190": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "191": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "192": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "193": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "multi-hop"
+ },
+ "194": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "195": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "196": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "197": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "198": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "199": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "200": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "201": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "202": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "203": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "204": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "205": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "206": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "207": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "208": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "209": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "210": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "211": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "212": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "213": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "214": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "215": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "216": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "217": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "218": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "219": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "220": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "221": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "222": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "223": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "224": {
+  "filings": [
+   "bank_of_america_2024",
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "225": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "226": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "227": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "228": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "229": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "230": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "231": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "232": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "233": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "234": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "235": {
+  "filings": [
+   "bank_of_america_2024",
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "236": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "multi-hop"
+ },
+ "237": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "238": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "239": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "240": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "241": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "242": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "243": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "244": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "245": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "246": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "247": {
+  "filings": [
+   "citigroup_2024",
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "248": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "249": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "250": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "251": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "252": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "253": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "254": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "255": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "256": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "257": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "258": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "259": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "260": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "261": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "enumerative"
+ },
+ "262": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "263": {
+  "filings": [
+   "morgan_stanley_2024",
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "264": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "265": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "266": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "267": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "268": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "269": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "270": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "271": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "272": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "273": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "274": {
+  "filings": [
+   "wells_fargo_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "275": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "276": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "277": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "278": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "279": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "280": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "281": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "282": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "283": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "boolean"
+ },
+ "284": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "285": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "286": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "numerical"
+ },
+ "287": {
+  "filings": [
+   "bank_of_america_2024",
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "288": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "289": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "290": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "compare-contrast"
+ },
+ "291": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "extractive"
+ },
+ "1752": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "1753": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "multi-hop"
+ },
+ "1754": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "1755": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "1756": {
+  "filings": [
+   "goldman_sachs_2024"
+  ],
+  "source": "human",
+  "type": "multi-hop"
+ },
+ "1757": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "multi-hop"
+ },
+ "1758": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "1759": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "multi-hop"
+ },
+ "1760": {
+  "filings": [
+   "bank_of_america_2024",
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "multi-hop"
+ },
+ "1761": {
+  "filings": [
+   "bank_of_america_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "1762": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "multi-hop"
+ },
+ "1763": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "1764": {
+  "filings": [
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "1765": {
+  "filings": [
+   "citigroup_2024"
+  ],
+  "source": "human",
+  "type": "open-ended"
+ },
+ "1766": {
+  "filings": [
+   "jpmorgan_chase_2024",
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "multi-hop"
+ },
+ "1767": {
+  "filings": [
+   "jpmorgan_chase_2024",
+   "morgan_stanley_2024"
+  ],
+  "source": "human",
+  "type": "multi-hop"
+ },
+ "1768": {
+  "filings": [
+   "jpmorgan_chase_2024"
+  ],
+  "source": "human",
+  "type": "multi-hop"
+ }
+}
